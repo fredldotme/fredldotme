@@ -1,10 +1,11 @@
 ## Hi there 👋
 
 I'm Alfred, Free/Libre/Open Source Developer based in Vienna, Austria.
-I'm mainly focusing my work on bringing GNU/Linux to more Android devices, and work on [https://ubuntu-touch.io](Ubuntu Touch).
+I'm mainly focusing my work on bringing GNU/Linux to more Android devices, and work on Ubuntu Touch.
 
 You can find more at:
 
+- Ubuntu Touch: https://ubuntu-touch.io
 - UBports GitLab: https://gitlab.com/ubports
 - Random thoughts, notes and Rap lyrics: https://gist.github.com/fredldotme
 
