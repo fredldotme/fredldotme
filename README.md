@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+I'm Alfred, Free/Libre/Open Source Developer based in Vienna, Austria.
+I'm mainly focusing my work on bringing GNU/Linux to more Android devices, and work on [https://ubuntu-touch.io](Ubuntu Touch).
+
+You can find more at:
+
+- UBports GitLab: https://gitlab.com/ubports
+- Random thoughts, notes and Rap lyrics: https://gist.github.com/fredldotme
+
 <!--
 **fredldotme/fredldotme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
